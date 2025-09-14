@@ -1,0 +1,5 @@
+{
+  "name": "Panthero Algo Forex Analyser",
+  "description": "An AI-powered tool that analyzes uploaded trading charts (Forex and Synthetic Indices), automatically detects the asset and timeframe, selects an appropriate trading strategy, and provides real-time entry, exit points, and rationale.",
+  "requestFramePermissions": []
+}
